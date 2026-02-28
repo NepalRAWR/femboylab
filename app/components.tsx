@@ -4,7 +4,7 @@ import {ReactNode} from 'react'
 
 export function Frame({children}:{children: ReactNode} ) {
     return (
-        <div className="flex h-screen justify-center bg-red-50">
+        <div className="flex min-h-screen justify-center bg-red-50">
             <div className="flex max-w-[50em] flex-col w- h-full justify-between pt-8 px-16 bg-purple-200">
             <header className="bg-purple-50">
                 <ul className="flex flex-row justify-between">
